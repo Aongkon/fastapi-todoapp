@@ -10,7 +10,7 @@ from sqlalchemy.ext.declarative import declarative_base
 # SQLALCHEMY_DATABASE_URL = 'mysql+pymysql://root:password@127.0.0.1:3306/TodoApplicationDatabase' # mysql er sathe connection er jonno ey link use kora hoy
 
 
-SQLALCHEMY_DATABASE_URL = 'postgresql://postgres.xhalodrxerlmaoooelgt:testaongkon123@aws-1-eu-west-1.pooler.supabase.com:5432/postgres'  # er maddhome online database set kora hoieche
+SQLALCHEMY_DATABASE_URL = 'postgresql://postgres.xhalodrxerlmaoooelgt:aongkontest12@aws-1-eu-west-1.pooler.supabase.com:5432/postgres'  # er maddhome online database set kora hoieche
 
 
 # engine = create_engine(SQLALCHEMY_DATABASE_URL, connect_args = {'check_same_thread':False}) sqlite er jonno lagto 
