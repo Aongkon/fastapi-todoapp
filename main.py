@@ -60,7 +60,8 @@ user_dependency = Annotated[dict, Depends(get_current_user)] # depends oi functi
 def read_todos(user: user_dependency, db : db_dependency):
     # return db.query(Todos).all()
     if user is None:
-        raise HTTPException(status_code = 404, detail = "Failed Authentication")
+        raise HTTPException(status_code = 401, detail = "Failed Authentication")
+
     return db.query(Todos).filter(Todos.owner_id == user.get('id')).all()
 
 
